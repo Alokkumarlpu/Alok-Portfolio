@@ -1,0 +1,49 @@
+Alok Kumar
+Full Stack Developer | MERN Stack Developer
+
+Contact
+Email: alokkumar985642@gmail.com
+Phone: +91 7970820876
+LinkedIn: https://linkedin.com/in/alok7970
+GitHub: https://github.com/Alokkumarlpu
+
+Professional Summary
+I am a Computer Science Engineering student at Lovely Professional University with strong experience in full-stack development using the MERN stack. I enjoy building scalable web applications, developing REST APIs, and creating responsive user interfaces. My experience includes developing secure applications, implementing authentication systems, and building full-stack solutions for real-world use cases. I am passionate about solving complex problems and continuously improving my technical skills.
+
+Skills
+Languages: C++, Python, Java, JavaScript, PHP
+Frameworks & Technologies: HTML, CSS, Tailwind CSS, React.js, Node.js, Django
+Tools & Platforms: MongoDB, MySQL, Git, GitHub
+Soft Skills: Problem Solving, Team Management, Adaptability
+
+Experience
+Web Development Intern, Vanillakart (Sep 2025 - Nov 2025)
+- Built and maintained responsive web applications using the MERN stack.
+- Implemented REST APIs and dynamic UI components.
+- Managed authentication systems, database operations, and performance optimization.
+- Collaborated with designers and developers to deliver scalable mobile-friendly web applications.
+
+Projects
+1) Car Rental Web Application (Django, MySQL, Razorpay, Tailwind CSS)
+Developed an online car rental management platform with role-based authentication, vehicle listing management, booking workflows, and secure payment integration with Razorpay.
+
+2) Language Translator Platform (MERN Stack)
+Developed a secure English-to-Hindi translation platform designed for government usage with role-based access, AI-powered translation, glossary management, bulk CSV translation, and history tracking.
+
+3) Java Applications Suite (Java, Swing, Multithreading)
+Built File Splitter & Merger, Road Runner Game, World Clock, and Snake Game with GUI interfaces, event handling, JDBC connectivity, and optimized I/O operations.
+
+Education
+- Lovely Professional University, B.Tech CSE (Aug 2023 - Present), CGPA: 7.06
+- P.L.S College Patna, Intermediate (PCM) (2022 - 2023), Percentage: 64%
+- Bal Vidya Niketan Patna, Matriculation (2020 - 2021), Percentage: 69%
+
+Certifications
+- Generative AI Mastermind - OutSkill (Nov 2025)
+- Cloud Computing - NPTEL (Oct 2025)
+- Google Adversarial Nibbler Project - LPU (Nov 2024)
+
+Achievements
+- Finalist (Top 10 Teams), HackSmart: Code India Forward
+  Developed a multilingual voice assistant using LLAMA LLM with real-time speech processing and API integration.
+- Python Coder Badge - Kaggle
